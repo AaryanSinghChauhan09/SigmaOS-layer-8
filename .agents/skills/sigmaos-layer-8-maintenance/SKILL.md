@@ -1,6 +1,6 @@
 ---
 name: sigmaos-layer-8-maintenance
-description: Maintain SigmaOS-layer-8 (sigmaos): SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums
+description: "Maintain SigmaOS-layer-8 (sigmaos): SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums"
 ---
 
 # SigmaOS-layer-8 Maintenance & Parity Skill

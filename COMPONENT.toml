@@ -4,7 +4,7 @@ kind = "component"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
 id = "sigmaos-layer-8"
-description = "SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums"
+description = "Layer 8 component for SigmaOS"
 
 [component.metadata]
 category = "sigmaos"

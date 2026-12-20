@@ -1,6 +1,6 @@
 # SigmaOS-layer-8
 
-SigmaOS sigmaos-layer-8 component
+Layer 8 component for SigmaOS.
 
 ## Overview
 

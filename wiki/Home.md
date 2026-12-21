@@ -4,7 +4,7 @@ Layer 8 component for SigmaOS.
 
 ## Overview
 
-`SigmaOS-layer-8` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-layer-8` — SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 

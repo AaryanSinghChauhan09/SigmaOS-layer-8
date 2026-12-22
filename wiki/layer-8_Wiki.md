@@ -6,7 +6,7 @@ SigmaOS inter-component messaging: length-prefixed framed envelope codec with ty
 
 SigmaOS-layer-8 is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `layer-8`, `sigmaos-layer-8`
 
 **Depends on:** (none)
 

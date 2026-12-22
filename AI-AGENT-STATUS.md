@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-layer-8
-- **Description:** SigmaOS inter-component messaging layer (Layer 8)
+- **Description:** SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums
 - **Implementation:** Rust — 2 source file(s), ~294 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2

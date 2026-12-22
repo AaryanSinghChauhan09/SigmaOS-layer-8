@@ -1,6 +1,6 @@
 # SigmaOS-layer-8
 
-- **Description:** Layer 8 component for SigmaOS
+- **Description:** SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~294 non-empty LOC

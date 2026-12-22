@@ -3,7 +3,7 @@ name = "SigmaOS-layer-8"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS layer-8 component"
+description = "SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums"
 
 [lib]
 name = "layer_8"

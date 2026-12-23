@@ -2,9 +2,9 @@
 
 - **Description:** SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~294 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `layer-8`, `sigmaos-layer-8`
 
 ## Quick start

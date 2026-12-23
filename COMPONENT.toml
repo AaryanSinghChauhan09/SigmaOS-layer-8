@@ -2,6 +2,7 @@
 name = "SigmaOS-layer-8"
 kind = "component"
 version = "0.1.0"
+language = "rust"
 license = "GPL-3.0-or-later"
 id = "sigmaos-layer-8"
 description = "SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums"
@@ -17,3 +18,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "GitHub Actions CI workflow present (.github/workflows)"
